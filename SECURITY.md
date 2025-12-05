@@ -33,6 +33,8 @@ If you are reporting for a bug bounty, more complete reports can contribute to a
 ## Preferred Languages
 
 We prefer all communications to be in English.
+Destroy All This World Programings and projects .
+I don't allow their usings my sorftware.
 
 ## Policy
 
